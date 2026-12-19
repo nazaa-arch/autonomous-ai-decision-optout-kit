@@ -1,5 +1,7 @@
 # Autonomous AI Decision-Log & UU PDP Opt-Out Kit
 
+[![CI](https://github.com/nazaa-arch/autonomous-ai-decision-optout-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/autonomous-ai-decision-optout-kit/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A ready-to-use **Python + FastAPI + Next.js** starter kit for logging autonomous AI agent decisions in a tamper-evident audit ledger and enforcing **UU No. 27 Tahun 2022 (UU PDP)** data-subject objection & opt-out rights (Pasal 8, 9, 10, and 11).
 
 Designed to help engineering and compliance teams address autonomous AI testing and accountability gaps—ensuring every automated decision is cryptographically traceable and every data-subject opt-out immediately halts purely automated decision-making in favor of human review.
