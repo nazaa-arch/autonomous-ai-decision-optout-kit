@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "autonomous-ai-decision-optout-kit"
-version = "0.1.0"
+version = "1.0.0"
 description = "Autonomous AI decision logger with tamper-evident audit trails and automated UU PDP data-subject objection & opt-out workflows."
 readme = "README.md"
 license = { text = "MIT" }
